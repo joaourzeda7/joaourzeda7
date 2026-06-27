@@ -1,7 +1,7 @@
-<h1 align="center">Olá, eu sou o João 👋</h1>
+<h1 align="center">Hi, I'm João 👋</h1>
 
 <p align="center">
-  Estudante de Engenharia de Software | Construindo o caminho rumo à IA Engineering
+  Software Engineering Student | Building my path toward AI Engineering
 </p>
 
 <p align="center">
@@ -10,16 +10,31 @@
 
 ---
 
-### 🧑‍💻 Sobre mim
+### 🧑‍💻 About Me
 
-- 🎓 Cursando **Engenharia de Software** no IFG - Campus Inhumas
-- 🤖 Focado em **IA, automação e desenvolvimento de software** com projetos práticos
-- 🔭 Trabalhando atualmente em projetos com **Python**
-- 🌱 Aprendendo na prática: Git/GitHub, OOP, engenharia de software e APIs
+- 🎓 Studying **Software Engineering** at IFG - Campus Inhumas
+- 🤖 Focused on **AI, automation, and software development**, with a strong practical orientation toward real projects
+- 🔭 Currently working on projects with **Python**
+- 🌱 Always building and learning through hands-on projects rather than pure theory
 
 ---
 
-### 🛠️ Stack
+### 📚 Learning Journey
+
+**✅ Already learned / solid foundation:**
+- Python (fundamentals & OOP)
+- Git & GitHub
+- Logic & Algorithms
+- Pandas
+- n8n (automation)
+
+**🔄 Currently studying:**
+- Python OOP (deepening advanced concepts)
+- Django (web development)
+- SQL
+---
+
+### 🛠️ Tech Stack
 
 <p align="center">
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
@@ -27,7 +42,7 @@
 
 ---
 
-### 📊 Estatísticas do GitHub
+### 📊 GitHub Stats
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=joaourzeda7&show_icons=true&theme=radical&hide_border=true" alt="GitHub stats" width="48%" />
@@ -40,7 +55,7 @@
 
 ---
 
-### 📫 Contato
+### 📫 Contact
 
 <p align="center">
   <a href="https://linkedin.com/in/joaourzeda7" target="_blank">
@@ -53,4 +68,3 @@
     <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
   </a>
 </p>
-
