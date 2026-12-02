@@ -1,7 +1,8 @@
+
 <h1 align="center">Hi, I'm João 👋</h1>
 
 <p align="center">
-  Software Engineering Student | Building my path toward AI Engineering
+  Software Engineering Student | Data & AI | Aspiring AI Engineer
 </p>
 
 <p align="center">
@@ -12,33 +13,106 @@
 
 ### 🧑‍💻 About Me
 
-- 🎓 Studying **Software Engineering** at IFG - Campus Inhumas
-- 🤖 Focused on **AI, automation, and software development**, with a strong practical orientation toward real projects
-- 🔭 Currently working on projects with **Python**
-- 🌱 Always building and learning through hands-on projects rather than pure theory
+- 🎓 Software Engineering undergraduate at **IFG - Campus Inhumas** (2026–2030).
+- 🤖 Focused on **Artificial Intelligence, Data Analytics and Process Automation**.
+- 🐍 Developing practical solutions with **Python, REST APIs and relational databases**.
+- 🧠 Interested in **LLMs, RAG, semantic search and AI integration**.
+- 💻 Strengthening my programming fundamentals through **C, C++ and algorithms**.
+- 🚀 Building my career toward **AI Engineering**.
 
 ---
 
 ### 📚 Learning Journey
 
-**✅ Already learned / solid foundation:**
-- Python (fundamentals & OOP)
+**✅ Knowledge and practical experience:**
+
+- Python & Object-Oriented Programming
+- Data Analysis with Pandas and NumPy
+- Microsoft Excel
+- SQL & Relational Databases
+- REST APIs & FastAPI
+- LLM Integration, RAG & Embeddings
 - Git & GitHub
-- Logic & Algorithms
-- Pandas
-- n8n (automation)
+- Process Automation
 
 **🔄 Currently studying:**
-- Python OOP (deepening advanced concepts)
-- Django (web development)
-- SQL
+
+- C & C++
+- Data Structures & Algorithms
+- Advanced SQL
+- Data Analytics & Visualization
+- Artificial Intelligence Engineering
+
 ---
 
 ### 🛠️ Tech Stack
 
-<p align="center">
+**Programming Languages**
+
+<p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black" />
+  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" />
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logoColor=white" />
 </p>
+
+**Data Analytics**
+
+<p>
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
+  <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" />
+</p>
+
+**Artificial Intelligence**
+
+<p>
+  <img src="https://img.shields.io/badge/Gemini_API-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" />
+  <img src="https://img.shields.io/badge/Groq_API-F55036?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Sentence_Transformers-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" />
+  <img src="https://img.shields.io/badge/RAG-6D28D9?style=for-the-badge" />
+</p>
+
+**Backend & Databases**
+
+<p>
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
+  <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
+  <img src="https://img.shields.io/badge/SQLAlchemy-D71F00?style=for-the-badge&logo=sqlalchemy&logoColor=white" />
+</p>
+
+**Development Tools**
+
+<p>
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" />
+  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
+</p>
+
+---
+
+### 🚀 Featured Projects
+
+#### [AxiiGains — AI-Powered Workout Platform](https://github.com/joaourzeda7/AxiiGains)
+
+A progressive web application combining **Artificial Intelligence, Data Analytics and Software Engineering** to automate workout planning and track performance indicators.
+
+**Technologies:** Python, FastAPI, Gemini API, SQLite, SQLAlchemy, React and Docker.
+
+#### Personal AI Assistant — RAG Chatbot
+
+An AI assistant that combines **Retrieval-Augmented Generation, semantic search and embeddings** to generate contextualized responses from a knowledge base.
+
+**Technologies:** Python, Groq API, Sentence Transformers and RAG.
+
+#### Facilita Redações — Process Automation
+
+A desktop application developed to automate workload planning, data processing, daily calculations and report generation.
+
+**Technologies:** Python, SQLite and CustomTkinter.
 
 ---
 
@@ -46,7 +120,7 @@
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=joaourzeda7&show_icons=true&theme=radical&hide_border=true" alt="GitHub stats" width="48%" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=joaourzeda7&theme=radical&hide_border=true" alt="GitHub streak" width="48%" />
+  <img src="https://streak-stats.demolab.com/?user=joaourzeda7&theme=radical&hide_border=true" alt="GitHub streak" width="48%" />
 </p>
 
 <p align="center">
@@ -67,4 +141,10 @@
   <a href="https://instagram.com/joaourzeda7" target="_blank">
     <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
   </a>
+</p>
+
+---
+
+<p align="center">
+  <i>Turning data into insights and ideas into intelligent solutions.</i>
 </p>
