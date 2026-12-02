@@ -71,7 +71,11 @@
   <img src="https://img.shields.io/badge/Groq_API-F55036?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Sentence_Transformers-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" />
   <img src="https://img.shields.io/badge/RAG-6D28D9?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white" />
+  <img src="https://img.shields.io/badge/OpenAI_Codex-181717?style=for-the-badge&logo=openai&logoColor=white" />
 </p>
+
+**LLMs · RAG · Semantic Search · Embeddings · Prompt Engineering**
 
 **Backend & Databases**
 
@@ -81,6 +85,8 @@
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
   <img src="https://img.shields.io/badge/SQLAlchemy-D71F00?style=for-the-badge&logo=sqlalchemy&logoColor=white" />
 </p>
+
+**REST APIs · JWT Authentication · JSON · Relational Databases**
 
 **Development Tools**
 
@@ -92,6 +98,8 @@
   <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
 </p>
 
+**Version Control · CI/CD · Automated Testing**
+
 ---
 
 ### 🚀 Featured Projects
@@ -100,17 +108,30 @@
 
 A progressive web application combining **Artificial Intelligence, Data Analytics and Software Engineering** to automate workout planning and track performance indicators.
 
+- Personalized workout generation using Google Gemini.
+- Historical data processing and performance visualization.
+- REST API development and JWT authentication.
+- Automated testing and continuous integration.
+
 **Technologies:** Python, FastAPI, Gemini API, SQLite, SQLAlchemy, React and Docker.
 
 #### Personal AI Assistant — RAG Chatbot
 
 An AI assistant that combines **Retrieval-Augmented Generation, semantic search and embeddings** to generate contextualized responses from a knowledge base.
 
+- Semantic information retrieval.
+- Embedding generation with Sentence Transformers.
+- LLM integration through the Groq API.
+
 **Technologies:** Python, Groq API, Sentence Transformers and RAG.
 
 #### Facilita Redações — Process Automation
 
-A desktop application developed to automate workload planning, data processing, daily calculations and report generation.
+A desktop application developed to solve a real-world workflow management problem through **data processing and process automation**.
+
+- Automated workload planning and daily calculations.
+- Report generation and historical data management.
+- Local relational database integration.
 
 **Technologies:** Python, SQLite and CustomTkinter.
 
